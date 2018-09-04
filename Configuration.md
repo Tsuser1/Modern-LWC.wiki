@@ -51,7 +51,7 @@ Protections are only active when a player is offline
 Block IDs to automatically blocks from /lwc admin purge, /lwc admin expire, etc.
 
 `optOut: false`
-Opt out of the optional metrics tooling. Available online: [http://metrics.griefcraft.com/plugin/LWC/](http://metrics.griefcraft.com/plugin/LWC/)
+Unused. You can now disable Metrics from the PluginMetrics/config.yml file.
 
 ```
 blacklistedBlocks:
