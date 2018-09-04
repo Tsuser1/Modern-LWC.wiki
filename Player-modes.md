@@ -10,12 +10,6 @@ Persist allows you to use a single-use command such as `/cprivate` or `/cinfo` m
 
 Enabling it is as easy as using the command `/cpersist` -- this command will toggle it on and off. Once you turn it off you will be able to use the command you were using one more time before it stops working.
 
-<center> ![](http://puu.sh/Ifdl) </center>
-
-<center> ![](http://puu.sh/IfdP) </center>
-
-(punching two blocks to remove their protections)
-
 ### Drop transfer
 
 **Permission: `lwc.mode.droptransfer`**
@@ -25,8 +19,6 @@ Drop transfer allows you to do just that: drop transfer items to your chest. **I
 When you drop an item (or stack) from your inventory to the ground, it will be transferred to the chest. If the chest is full, you will be notified and the items that did not fit will be returned to you.
 
 To enable it first you need to select a chest using `/cdroptransfer select` to mark it as your target.
-
-<center> ![](http://puu.sh/IfeV) </center>
 
 Once you select it, drop transferring is ON until you either disable it with `/cdroptransfer off` or log out.
 
