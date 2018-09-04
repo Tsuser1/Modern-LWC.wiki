@@ -66,7 +66,7 @@ Alias: `/credstone <on/off>`<br />
 Example:<br />
 `/lwc flag hopper off`<br />
 `/lwc flag magnet on`<br />
-For more information read [Protection Flags](../Protection-Flags)<br />
+For more information read [Protection Flags](../wiki/Protection-Flags)<br />
 
 **`/lwc menu`**<br />
 The basic version of the menu displays basic commands like `/cprivate` and `/cinfo`. The advanced version lets you see more info and detailed commands.<br />
